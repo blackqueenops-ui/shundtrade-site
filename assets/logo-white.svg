@@ -1,0 +1,20 @@
+<svg width="680" height="280" viewBox="0 0 680 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitleWhite">
+  <title id="logoTitleWhite">SHund Trade SIA</title>
+  <polygon points="90,78 144,109 144,171 90,202 36,171 36,109" fill="#FFFFFF"/>
+  <polygon points="90,94 130,117 130,163 90,186 50,163 50,117" fill="#FFFFFF"/>
+  <polygon points="90,110 116,125 116,155 90,170 64,155 64,125" fill="#FFFFFF"/>
+  <line x1="90" y1="78"  x2="90"  y2="110" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="144" y1="109" x2="116" y2="125" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="144" y1="171" x2="116" y2="155" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="90"  y1="202" x2="90"  y2="170" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="36"  y1="171" x2="64"  y2="155" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="36"  y1="109" x2="64"  y2="125" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="90" cy="140" r="8" fill="#FFFFFF"/>
+  <text x="178" y="122" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="700"
+        letter-spacing="-1" fill="#FFFFFF">SHund</text>
+  <text x="178" y="170" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="400"
+        letter-spacing="6" fill="#FFFFFF">TRADE</text>
+  <line x1="178" y1="186" x2="560" y2="186" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="178" y="210" font-family="Arial,Helvetica,sans-serif" font-size="13"
+        letter-spacing="2" fill="#FFFFFF">RIGA, LATVIA  ·  REG. 40203706714</text>
+</svg>

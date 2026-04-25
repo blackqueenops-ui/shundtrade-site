@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHund Trade SIA — Independent Commodity Trading House</title>
+  <meta name="description" content="SHund Trade SIA is a Latvian-registered independent commodity trading house specialising in crude oil and refined petroleum products.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Critical inline: prevent FOUC for font loading */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: swap;
+      src: url('assets/fonts/Inter-Variable.woff2') format('woff2');
+    }
+  </style>
+</head>
+<body class="bg-abyss text-ink-50 font-sans antialiased">
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="site-header fixed top-0 left-0 right-0 z-50">
+    <div class="max-w-content mx-auto px-6 flex items-center justify-between h-16 md:h-20">
+      <!-- Logo -->
+      <a href="#" aria-label="SHund Trade SIA — Home">
+        <img src="assets/logo-white.svg" alt="SHund Trade SIA" class="h-8 w-auto">
+      </a>
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav flex items-center gap-8">
+        <a href="#about" class="nav-link text-sm text-ink-200 hover:text-ink-50 transition-colors" data-i18n="nav.about">About</a>
+        <a href="#services" class="nav-link text-sm text-ink-200 hover:text-ink-50 transition-colors" data-i18n="nav.services">Services</a>
+        <a href="#contact" class="nav-link text-sm text-ink-200 hover:text-ink-50 transition-colors" data-i18n="nav.contact">Contact</a>
+        <a href="#contact" class="btn btn-header" data-i18n="nav.cta">Get in touch</a>
+      </nav>
+      <!-- Hamburger -->
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <!-- Mobile Nav -->
+    <nav id="mobile-nav" class="mobile-nav">
+      <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+      <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
+      <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      <a href="#contact" data-i18n="nav.cta">Get in touch</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ═══ HERO ═══ -->
+    <section class="hero relative min-h-screen overflow-hidden" style="background: var(--abyss);">
+      <!-- Atmospheric background image -->
+      <div class="section-bg section-bg--hero" aria-hidden="true">
+        <div class="section-bg__image" style="background-image: url('assets/hero-bg.jpg');"></div>
+        <div class="section-bg__overlay"></div>
+      </div>
+      <!-- Gradient mesh -->
+      <div class="hero-gradient-mesh" aria-hidden="true">
+        <div class="blob blob--1"></div>
+        <div class="blob blob--2"></div>
+        <div class="blob blob--3"></div>
+      </div>
+      <!-- Dot grid -->
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <!-- 2-column grid container -->
+      <div class="hero__container">
+        <!-- Left: text content -->
+        <div class="hero__content">
+          <!-- Eyebrow -->
+          <div class="mb-8" data-reveal>
+            <span class="inline-flex items-center gap-2 border border-hairline rounded-full px-4 py-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-steel-600 inline-block"></span>
+              <span class="font-mono text-xs tracking-[0.18em] uppercase text-steel-400" data-i18n="hero.eyebrow">INDEPENDENT COMMODITY TRADING HOUSE</span>
+            </span>
+          </div>
+
+          <!-- H1 -->
+          <h1 class="font-light mb-8" data-reveal data-reveal-delay="100" style="font-size: clamp(44px, 5.2vw, 72px); line-height: 1.05; letter-spacing: -0.04em;">
+            <span data-i18n="hero.h1.line1">Crude oil and refined petroleum products,</span><br>
+            <span data-i18n="hero.h1.line2.before">traded with </span><span class="gold-underline" data-i18n="hero.h1.line2.accent">European discipline</span><span data-i18n="hero.h1.line2.after">.</span>
+          </h1>
+
+          <!-- Sub -->
+          <p class="text-ink-200 max-w-hero-sub mb-10" data-reveal data-reveal-delay="200" style="font-size: clamp(16px, 1.3vw, 19px); line-height: 1.65;">
+            <span data-i18n="hero.sub">Latvian-registered. Operating across Switzerland, the European Union, the Middle East, and Ukraine — managing the full trade execution cycle from origination to discharge.</span>
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-wrap gap-4" data-reveal data-reveal-delay="300">
+            <a href="#contact" class="btn btn-primary" data-i18n="hero.cta.primary">Get in touch</a>
+            <a href="#about" class="btn btn-ghost" data-i18n="hero.cta.secondary">View company details</a>
+          </div>
+        </div>
+
+        <!-- Right: trade-flow visualization -->
+        <div class="hero__viz-col">
+          <div class="hero-viz" aria-hidden="true">
+            <svg viewBox="0 0 600 540" class="trade-graph" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%"   stop-color="#2E6DA4" stop-opacity="0.15"/>
+                  <stop offset="50%"  stop-color="#5B9FD0" stop-opacity="0.65"/>
+                  <stop offset="100%" stop-color="#C9A227" stop-opacity="0.45"/>
+                </linearGradient>
+                <radialGradient id="destGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%"   stop-color="#C9A227" stop-opacity="0.35"/>
+                  <stop offset="100%" stop-color="#C9A227" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="6"/>
+                </filter>
+              </defs>
+
+              <!-- Glow halo behind destination -->
+              <circle cx="480" cy="270" r="60" fill="url(#destGlow)"/>
+
+              <!-- Flow paths: Bezier curves from each source to destination -->
+              <path class="flow-line flow-line--1"
+                    d="M 60 120 C 220 120, 320 200, 480 270"
+                    stroke="url(#flowGradient)" stroke-width="1.5" fill="none"/>
+              <path class="flow-line flow-line--2"
+                    d="M 60 270 C 220 270, 320 270, 480 270"
+                    stroke="url(#flowGradient)" stroke-width="1.5" fill="none"/>
+              <path class="flow-line flow-line--3"
+                    d="M 60 420 C 220 420, 320 340, 480 270"
+                    stroke="url(#flowGradient)" stroke-width="1.5" fill="none"/>
+
+              <!-- Source node 1: Switzerland -->
+              <g class="trade-node">
+                <circle class="node-pulse" cx="60" cy="120" r="14" fill="#5B9FD0"/>
+                <circle cx="60" cy="120" r="5" fill="#5B9FD0"/>
+                <text x="82" y="116" class="node-label">SWITZERLAND</text>
+                <text x="82" y="132" class="node-sub">PLATTS · ICIS</text>
+              </g>
+
+              <!-- Source node 2: European Union -->
+              <g class="trade-node">
+                <circle class="node-pulse" cx="60" cy="270" r="14" fill="#5B9FD0"/>
+                <circle cx="60" cy="270" r="5" fill="#5B9FD0"/>
+                <text x="82" y="266" class="node-label">EUROPEAN UNION</text>
+                <text x="82" y="282" class="node-sub">ARGUS · EN 590</text>
+              </g>
+
+              <!-- Source node 3: Middle East -->
+              <g class="trade-node">
+                <circle class="node-pulse" cx="60" cy="420" r="14" fill="#5B9FD0"/>
+                <circle cx="60" cy="420" r="5" fill="#5B9FD0"/>
+                <text x="82" y="416" class="node-label">MIDDLE EAST</text>
+                <text x="82" y="432" class="node-sub">CRUDE · NAPHTHA</text>
+              </g>
+
+              <!-- Destination node: Ukraine -->
+              <g class="trade-node trade-node--destination">
+                <circle class="node-pulse node-pulse--gold" cx="480" cy="270" r="20" fill="#C9A227"/>
+                <circle cx="480" cy="270" r="8" fill="#C9A227"/>
+                <text x="500" y="266" class="node-label node-label--bright">UKRAINE</text>
+                <text x="500" y="282" class="node-sub">EASTERN EUROPE</text>
+              </g>
+
+              <!-- Annotation badges along the curves -->
+              <g class="flow-tag">
+                <rect x="246" y="186" width="58" height="18" rx="3" fill="#0B1828" stroke="#1E2C42" stroke-width="1"/>
+                <text x="275" y="198" class="flow-tag-text">SPOT</text>
+              </g>
+              <g class="flow-tag">
+                <rect x="246" y="261" width="58" height="18" rx="3" fill="#0B1828" stroke="#1E2C42" stroke-width="1"/>
+                <text x="275" y="273" class="flow-tag-text">L/C</text>
+              </g>
+              <g class="flow-tag">
+                <rect x="246" y="336" width="58" height="18" rx="3" fill="#0B1828" stroke="#1E2C42" stroke-width="1"/>
+                <text x="275" y="348" class="flow-tag-text">TERM</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marquee strip -->
+      <div class="absolute bottom-0 left-0 right-0 border-t border-hairline-soft py-3">
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee__track">
+            <div class="marquee__content font-mono text-xs tracking-[0.18em] uppercase text-ink-400">PLATTS DATED BRENT&nbsp; · &nbsp;ICIS&nbsp; · &nbsp;ARGUS MEDIA&nbsp; · &nbsp;EN 590&nbsp; · &nbsp;GASOIL 10 PPM&nbsp; · &nbsp;GASOIL 50 PPM&nbsp; · &nbsp;NAPHTHA&nbsp; · &nbsp;LETTERS OF CREDIT&nbsp; · &nbsp;BANK GUARANTEES&nbsp; · &nbsp;SGS / INTERTEK&nbsp; · &nbsp;BILLS OF LADING&nbsp; · &nbsp;</div>
+            <div class="marquee__content font-mono text-xs tracking-[0.18em] uppercase text-ink-400">PLATTS DATED BRENT&nbsp; · &nbsp;ICIS&nbsp; · &nbsp;ARGUS MEDIA&nbsp; · &nbsp;EN 590&nbsp; · &nbsp;GASOIL 10 PPM&nbsp; · &nbsp;GASOIL 50 PPM&nbsp; · &nbsp;NAPHTHA&nbsp; · &nbsp;LETTERS OF CREDIT&nbsp; · &nbsp;BANK GUARANTEES&nbsp; · &nbsp;SGS / INTERTEK&nbsp; · &nbsp;BILLS OF LADING&nbsp; · &nbsp;</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section id="about" class="relative bg-navy-900 border-t border-hairline" style="padding: clamp(80px, 12vh, 160px) 0; isolation: isolate;">
+      <!-- Atmospheric background -->
+      <div class="section-bg section-bg--about" aria-hidden="true">
+        <div class="section-bg__image" style="background-image: url('assets/about-bg.jpg');"></div>
+        <div class="section-bg__overlay"></div>
+      </div>
+      <div class="max-w-content mx-auto px-6 relative z-10">
+        <!-- Section bar -->
+        <div class="section-bar font-mono text-xs tracking-[0.18em] uppercase text-ink-400" data-reveal>
+          <span data-i18n="about.bar">01 / ABOUT</span>
+        </div>
+
+        <!-- Heading -->
+        <h2 class="font-extralight text-ink-50 mb-4" data-reveal style="font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.04em;">
+          <span data-i18n="about.heading">Who we are</span>
+        </h2>
+        <p class="text-ink-200 mb-12 md:mb-16" data-reveal style="font-size: clamp(16px, 1.3vw, 19px); line-height: 1.65;">
+          <span data-i18n="about.subheading">Latvian-registered company. Public Commercial Register entry. Verifiable identity.</span>
+        </p>
+
+        <!-- Two columns -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
+          <!-- Left: narrative -->
+          <div data-reveal>
+            <p class="text-ink-200 mb-8" style="font-size: 17px; line-height: 1.65;" data-i18n="about.text">
+              SHund Trade SIA is incorporated in the Republic of Latvia and listed on the official Commercial Register. Our identity, registration, and standing are publicly verifiable through the Latvian Enterprise Register.
+            </p>
+            <div class="space-y-4">
+              <a href="https://info.ur.gov.lv/#/legal-entity/40203706714" target="_blank" rel="noopener noreferrer" class="arrow-link text-ink-200 text-sm">
+                <span data-i18n="about.link.register">View on Latvian Enterprise Register</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a href="assets/excerpt.pdf" download class="arrow-link text-ink-200 text-sm">
+                <span data-i18n="about.link.excerpt">Download official excerpt (PDF)</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: credential card -->
+          <div class="info-card" data-reveal data-reveal-delay="120">
+            <dl>
+              <dt data-i18n="about.card.name.label">COMPANY NAME</dt>
+              <dd data-i18n="about.card.name.value">SHund Trade SIA</dd>
+
+              <dt data-i18n="about.card.form.label">LEGAL FORM</dt>
+              <dd><span data-i18n="about.card.form.value">Limited Liability Company
+(SIA — Sabiedriba ar ierobezotu atbildibu)</span></dd>
+
+              <dt data-i18n="about.card.reg.label">REGISTRATION NUMBER</dt>
+              <dd class="font-mono tracking-wider" data-i18n="about.card.reg.value">40203706714</dd>
+
+              <dt data-i18n="about.card.address.label">REGISTERED ADDRESS</dt>
+              <dd><span data-i18n="about.card.address.value">Krasotaju iela 13A — 45
+Riga, LV-1009, Latvia</span></dd>
+
+              <dt data-i18n="about.card.register.label">REGISTER</dt>
+              <dd data-i18n="about.card.register.value">Commercial Register of the Republic of Latvia</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ SERVICES ═══ -->
+    <section id="services" class="relative bg-abyss border-t border-hairline" style="padding: clamp(80px, 12vh, 160px) 0; isolation: isolate;">
+      <!-- Atmospheric background -->
+      <div class="section-bg section-bg--services" aria-hidden="true">
+        <div class="section-bg__image" style="background-image: url('assets/services-bg.jpg');"></div>
+        <div class="section-bg__overlay"></div>
+      </div>
+      <div class="max-w-content mx-auto px-6 relative z-10">
+        <!-- Section bar -->
+        <div class="section-bar font-mono text-xs tracking-[0.18em] uppercase text-ink-400" data-reveal>
+          <span data-i18n="services.bar">02 / SERVICES</span>
+        </div>
+
+        <!-- Heading -->
+        <h2 class="font-extralight text-ink-50 mb-4" data-reveal style="font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.04em;">
+          <span data-i18n="services.heading">What we do</span>
+        </h2>
+        <p class="text-ink-200 mb-12 md:mb-16" data-reveal style="font-size: clamp(16px, 1.3vw, 19px); line-height: 1.65;">
+          <span data-i18n="services.subheading">Principal intermediary in the European petroleum products trading chain.</span>
+        </p>
+
+        <!-- Verbatim prose block -->
+        <div class="max-w-prose mx-0" data-reveal>
+          <p class="text-ink-200 mb-16" style="font-size: 18px; line-height: 1.75;" data-i18n="services.text">
+            SHund Trade SIA is a Latvian-registered independent commodity trading house specialising in crude oil and refined petroleum products. Operating as a principal intermediary, we facilitate the origination, structuring, and physical delivery of hydrocarbon cargoes between established trading counterparties in Switzerland, the European Union, and the Middle East, and licensed offtakers and energy distributors in Ukraine and Eastern Europe. Our core trading activity covers crude oil, gasoil (10 ppm and 50 ppm sulphur), diesel fuel (EN 590), naphtha, and related hydrocarbon fractions. We operate on both spot and term contract basis, with pricing referenced to published benchmarks including Platts Dated Brent, ICIS, and Argus Media assessments. We manage the full trade execution cycle: term sheet and contract negotiation, price fixation and hedging coordination, payment structuring (open account, documentary letters of credit, and bank guarantees), vessel nomination and chartering liaison, cargo surveying, and full documentary compliance — including bills of lading, certificates of quality and quantity, SGS/Intertek inspection reports, and customs clearance documentation. Counterparties benefit from competitive differential pricing, structured payment terms, back-to-back contract execution, and a single point of accountability across the supply chain — from origination through to discharge port delivery.
+          </p>
+        </div>
+
+        <!-- Label/value rows -->
+        <div class="max-w-prose mx-0 space-y-0">
+          <div class="py-5 border-t border-hairline flex flex-col md:flex-row md:gap-8" data-reveal>
+            <span class="font-mono text-xs tracking-[0.18em] uppercase text-ink-400 md:w-32 flex-shrink-0 mb-2 md:mb-0" data-i18n="services.geo.label">GEOGRAPHY</span>
+            <span class="text-ink-50" style="font-size: 15px;" data-i18n="services.geo.value">Switzerland · European Union · Middle East → Ukraine · Eastern Europe</span>
+          </div>
+          <div class="py-5 border-t border-hairline flex flex-col md:flex-row md:gap-8" data-reveal data-reveal-delay="100">
+            <span class="font-mono text-xs tracking-[0.18em] uppercase text-ink-400 md:w-32 flex-shrink-0 mb-2 md:mb-0" data-i18n="services.products.label">PRODUCTS</span>
+            <span class="text-ink-50" style="font-size: 15px;" data-i18n="services.products.value">Crude oil · Gasoil 10 ppm / 50 ppm · Diesel EN 590 · Naphtha</span>
+          </div>
+          <div class="py-5 border-t border-hairline border-b flex flex-col md:flex-row md:gap-8" data-reveal data-reveal-delay="200">
+            <span class="font-mono text-xs tracking-[0.18em] uppercase text-ink-400 md:w-32 flex-shrink-0 mb-2 md:mb-0" data-i18n="services.pricing.label">PRICING</span>
+            <span class="text-ink-50" style="font-size: 15px;" data-i18n="services.pricing.value">Platts Dated Brent · ICIS · Argus Media</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section id="contact" class="relative bg-navy-900 border-t border-hairline" style="padding: clamp(80px, 12vh, 160px) 0; isolation: isolate;">
+      <!-- Atmospheric background -->
+      <div class="section-bg section-bg--contact" aria-hidden="true">
+        <div class="section-bg__image" style="background-image: url('assets/contact-bg.jpg');"></div>
+        <div class="section-bg__overlay"></div>
+      </div>
+      <div class="max-w-content mx-auto px-6 relative z-10">
+        <!-- Section bar -->
+        <div class="section-bar font-mono text-xs tracking-[0.18em] uppercase text-ink-400" data-reveal>
+          <span data-i18n="contact.bar">03 / CONTACT</span>
+        </div>
+
+        <!-- Heading -->
+        <h2 class="font-extralight text-ink-50 mb-4" data-reveal style="font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.04em;">
+          <span data-i18n="contact.heading">Get in touch</span>
+        </h2>
+        <p class="text-ink-200 mb-12 md:mb-16" data-reveal style="font-size: clamp(16px, 1.3vw, 19px); line-height: 1.65;">
+          <span data-i18n="contact.subheading">For commercial inquiries, partnership proposals, or trade documentation requests.</span>
+        </p>
+
+        <!-- Two columns -->
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-16">
+          <!-- Left: form (3fr) -->
+          <div class="lg:col-span-3" data-reveal>
+            <div id="form-status"></div>
+            <form id="contact-form" novalidate>
+              <!-- Honeypot -->
+              <div class="hp-field" aria-hidden="true">
+                <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="space-y-5">
+                <!-- Full name -->
+                <div class="field">
+                  <input type="text" id="field-name" name="name" required minlength="2" placeholder=" " autocomplete="name">
+                  <label for="field-name" data-i18n="contact.field.name">Full name</label>
+                  <div class="error-msg"></div>
+                </div>
+
+                <!-- Company -->
+                <div class="field">
+                  <input type="text" id="field-company" name="company" required minlength="2" placeholder=" " autocomplete="organization">
+                  <label for="field-company" data-i18n="contact.field.company">Company name</label>
+                  <div class="error-msg"></div>
+                </div>
+
+                <!-- Country -->
+                <div class="field">
+                  <input type="text" id="field-country" name="country" required minlength="2" placeholder=" " autocomplete="country-name">
+                  <label for="field-country" data-i18n="contact.field.country">Country</label>
+                  <div class="error-msg"></div>
+                </div>
+
+                <!-- Email -->
+                <div class="field">
+                  <input type="email" id="field-email" name="email" required placeholder=" " autocomplete="email">
+                  <label for="field-email" data-i18n="contact.field.email">Email address</label>
+                  <div class="error-msg"></div>
+                </div>
+
+                <!-- Phone -->
+                <div class="field">
+                  <input type="tel" id="field-phone" name="phone" placeholder=" " autocomplete="tel">
+                  <label for="field-phone" data-i18n="contact.field.phone">Phone number</label>
+                  <div class="error-msg"></div>
+                </div>
+
+                <!-- Subject -->
+                <div class="field">
+                  <select id="field-subject" name="subject" required>
+                    <option value="" disabled selected></option>
+                    <option value="General inquiry" data-i18n="contact.subject.general">General inquiry</option>
+                    <option value="Product inquiry" data-i18n="contact.subject.product">Product inquiry</option>
+                    <option value="Partnership" data-i18n="contact.subject.partnership">Partnership</option>
+                    <option value="Other" data-i18n="contact.subject.other">Other</option>
+                  </select>
+                  <label for="field-subject" data-i18n="contact.field.subject">Subject</label>
+                  <div class="error-msg"></div>
+                </div>
+
+                <!-- Message -->
+                <div class="field">
+                  <textarea id="field-message" name="message" required minlength="20" maxlength="4000" placeholder=" " rows="4"></textarea>
+                  <label for="field-message" data-i18n="contact.field.message">Message</label>
+                  <div class="error-msg"></div>
+                </div>
+
+                <!-- Consent -->
+                <div class="consent-field">
+                  <input type="checkbox" id="field-consent" name="consent" required>
+                  <label for="field-consent" data-i18n="contact.consent" data-i18n-html>I consent to the processing of my personal data for the purpose of responding to my inquiry. See <a href="#privacy" class="underline hover:text-steel-500 transition-colors">Privacy Notice</a>.</label>
+                  <div class="error-msg" style="margin-left: 30px;"></div>
+                </div>
+
+                <!-- Submit -->
+                <div class="pt-2">
+                  <button type="submit" class="btn btn-primary w-full md:w-auto" data-i18n="contact.submit">Send message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right: office card (2fr) -->
+          <div class="lg:col-span-2" data-reveal data-reveal-delay="120">
+            <div class="info-card">
+              <dl>
+                <dt data-i18n="contact.office.label">OFFICE</dt>
+                <dd><span data-i18n="contact.office.value">Krasotaju iela 13A — 45
+Riga, LV-1009, Latvia</span></dd>
+
+                <dt data-i18n="contact.office.email.label">EMAIL</dt>
+                <dd><span data-cfg="RECIPIENT_DISPLAY">info@shundtrade.com</span></dd>
+
+                <dt data-i18n="contact.office.reg.label">REGISTRATION</dt>
+                <dd data-i18n="contact.office.reg.value">40203706714 · Commercial Register of the Republic of Latvia</dd>
+              </dl>
+            </div>
+            <p class="mt-6 font-mono text-xs tracking-[0.18em] uppercase text-ink-400" style="font-size: 11px;" data-i18n="contact.office.note">
+              RESPONSES WITHIN 1–2 BUSINESS DAYS · LANGUAGES: ENGLISH
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ PRIVACY ═══ -->
+    <section id="privacy" class="bg-abyss border-t border-hairline" style="padding: clamp(80px, 12vh, 160px) 0;">
+      <div class="max-w-content mx-auto px-6">
+        <!-- Section bar -->
+        <div class="section-bar font-mono text-xs tracking-[0.18em] uppercase text-ink-400" data-reveal>
+          <span data-i18n="privacy.bar">04 / LEGAL</span>
+        </div>
+
+        <!-- Heading -->
+        <h2 class="font-extralight text-ink-50 mb-2" data-reveal style="font-size: 32px; line-height: 1.15; letter-spacing: -0.02em;">
+          <span data-i18n="privacy.heading">Privacy Notice</span>
+        </h2>
+        <p class="font-mono text-xs tracking-[0.18em] uppercase text-ink-400 mb-12" data-reveal style="font-size: 11px;" data-i18n="privacy.updated">
+          LAST UPDATED · APRIL 2026
+        </p>
+
+        <div class="max-w-prose space-y-8" data-reveal>
+          <div>
+            <h3 class="text-ink-50 font-medium mb-2" style="font-size: 18px;" data-i18n="privacy.controller.heading">Data controller</h3>
+            <p class="text-ink-200" style="font-size: 16px; line-height: 1.65;" data-i18n="privacy.controller.text">SHund Trade SIA, registration number 40203706714, registered at Krasotaju iela 13A — 45, Riga, LV-1009, Latvia.</p>
+          </div>
+          <div>
+            <h3 class="text-ink-50 font-medium mb-2" style="font-size: 18px;" data-i18n="privacy.collect.heading">Data we collect</h3>
+            <p class="text-ink-200" style="font-size: 16px; line-height: 1.65;" data-i18n="privacy.collect.text">When you submit our contact form, we collect: your full name, company name, country, email address, phone number (if provided), inquiry subject, and message content.</p>
+          </div>
+          <div>
+            <h3 class="text-ink-50 font-medium mb-2" style="font-size: 18px;" data-i18n="privacy.purpose.heading">Purpose and legal basis</h3>
+            <p class="text-ink-200" style="font-size: 16px; line-height: 1.65;" data-i18n="privacy.purpose.text">We process this data to respond to your inquiry and conduct related business correspondence. Legal basis: your explicit consent under Article 6(1)(a) of the GDPR, given when you submit the form.</p>
+          </div>
+          <div>
+            <h3 class="text-ink-50 font-medium mb-2" style="font-size: 18px;" data-i18n="privacy.recipients.heading">Recipients</h3>
+            <p class="text-ink-200" style="font-size: 16px; line-height: 1.65;" data-i18n="privacy.recipients.text">Form submissions are processed on our behalf by Formspree (operated by Frontspread, LLC, United States) acting as our data processor. We do not disclose your data to any other third party unless required by law.</p>
+          </div>
+          <div>
+            <h3 class="text-ink-50 font-medium mb-2" style="font-size: 18px;" data-i18n="privacy.transfers.heading">International transfers</h3>
+            <p class="text-ink-200" style="font-size: 16px; line-height: 1.65;" data-i18n="privacy.transfers.text">Form submissions may be transferred outside the European Economic Area (to our processor's United States servers) under the EU–US Data Privacy Framework or equivalent contractual safeguards.</p>
+          </div>
+          <div>
+            <h3 class="text-ink-50 font-medium mb-2" style="font-size: 18px;" data-i18n="privacy.retention.heading">Retention</h3>
+            <p class="text-ink-200" style="font-size: 16px; line-height: 1.65;" data-i18n="privacy.retention.text">We retain inquiry data for up to 24 months after our last correspondence, after which it is deleted unless a contractual relationship has been established.</p>
+          </div>
+          <div>
+            <h3 class="text-ink-50 font-medium mb-2" style="font-size: 18px;" data-i18n="privacy.rights.heading">Your rights</h3>
+            <p class="text-ink-200" style="font-size: 16px; line-height: 1.65;" data-i18n="privacy.rights.text">You have the right to request access, rectification, erasure, restriction of processing, and data portability. You may withdraw your consent at any time. Contact us at the address above to exercise these rights. You also have the right to lodge a complaint with the Latvian Data State Inspectorate (Datu valsts inspekcija, www.dvi.gov.lv).</p>
+          </div>
+          <div>
+            <h3 class="text-ink-50 font-medium mb-2" style="font-size: 18px;" data-i18n="privacy.updates.heading">Updates</h3>
+            <p class="text-ink-200" style="font-size: 16px; line-height: 1.65;" data-i18n="privacy.updates.text">This notice may be updated. The current version is always available at this URL.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="bg-abyss border-t border-hairline">
+    <!-- Top row -->
+    <div class="max-w-content mx-auto px-6" style="padding-top: clamp(48px, 8vh, 96px); padding-bottom: clamp(48px, 8vh, 96px);">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <!-- Identity -->
+        <div>
+          <img src="assets/logo-white.svg" alt="SHund Trade SIA" class="h-8 w-auto mb-4" style="min-width: 120px;">
+          <p class="text-ink-400 text-sm" data-i18n="footer.tagline">Independent commodity trading house · Riga, Latvia</p>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="flex flex-col gap-3">
+          <a href="#about" class="text-ink-200 text-sm hover:text-steel-500 transition-colors" data-i18n="footer.nav.about">About</a>
+          <a href="#services" class="text-ink-200 text-sm hover:text-steel-500 transition-colors" data-i18n="footer.nav.services">Services</a>
+          <a href="#contact" class="text-ink-200 text-sm hover:text-steel-500 transition-colors" data-i18n="footer.nav.contact">Contact</a>
+          <a href="#privacy" class="text-ink-200 text-sm hover:text-steel-500 transition-colors" data-i18n="footer.nav.privacy">Privacy Notice</a>
+          <a href="assets/excerpt.pdf" download class="text-ink-200 text-sm hover:text-steel-500 transition-colors" data-i18n="footer.nav.excerpt">Download official excerpt (PDF)</a>
+        </nav>
+
+        <!-- Identity block -->
+        <div class="space-y-3">
+          <div>
+            <span class="font-mono text-ink-400 block" style="font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;" data-i18n="footer.id.company.label">COMPANY</span>
+            <span class="text-ink-200 text-sm" data-i18n="footer.id.company.value">SHund Trade SIA</span>
+          </div>
+          <div>
+            <span class="font-mono text-ink-400 block" style="font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;" data-i18n="footer.id.reg.label">REGISTRATION</span>
+            <span class="text-ink-200 text-sm" data-i18n="footer.id.reg.value">40203706714</span>
+          </div>
+          <div>
+            <span class="font-mono text-ink-400 block" style="font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;" data-i18n="footer.id.address.label">ADDRESS</span>
+            <span class="text-ink-200 text-sm"><span data-i18n="footer.id.address.value">Krasotaju iela 13A — 45
+Riga, LV-1009, Latvia</span></span>
+          </div>
+          <div>
+            <span class="font-mono text-ink-400 block" style="font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;" data-i18n="footer.id.register.label">REGISTER</span>
+            <a href="https://info.ur.gov.lv/#/legal-entity/40203706714" target="_blank" rel="noopener noreferrer" class="text-ink-200 text-sm hover:text-steel-500 transition-colors" data-i18n="footer.id.register.link">ur.gov.lv</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Big wordmark band -->
+    <div class="wordmark-band text-center px-6" style="height: clamp(80px, 15vw, 180px);">
+      <div class="font-extralight text-navy-700 select-none" style="font-size: clamp(80px, 15vw, 180px); line-height: 1; letter-spacing: -0.04em; transform: translateY(15%);">
+        SHUND TRADE
+      </div>
+    </div>
+
+    <!-- Bottom strip -->
+    <div class="border-t border-hairline">
+      <div class="max-w-content mx-auto px-6 py-6 flex flex-col md:flex-row justify-between gap-2">
+        <span class="text-ink-400 text-xs" data-i18n="footer.copyright">&copy; 2026 SHund Trade SIA. All rights reserved.</span>
+        <span class="text-ink-400 text-xs" data-i18n="footer.reg">Reg. 40203706714 · Commercial Register of the Republic of Latvia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="config.js"></script>
+  <script src="i18n/en.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>
